@@ -15,4 +15,5 @@
 | #           | Entry | Date |
 |------------------|-------------|-------------|
 | 1.           | [Account Set Up](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Account-Set-Up)| _Friday, 9th January, 2026_ |
+|2. |[Docker](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Docker)|  _Friday, 9th January, 2026_ |
 
