@@ -10,7 +10,11 @@ ii. I used this [video](https://www.youtube.com/watch?v=JBEUKrjbWqg) resource fo
 iii. It took around 5 minutes to install.
 
 
+
+Pulling the image took around 7 minutes.
 ## NOTES:
+The installation process and pulling the image took more than 5 minutes each.
+
 
 ## New Learnings:
 
