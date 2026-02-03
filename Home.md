@@ -8,6 +8,15 @@
 | Course           | BCB420 |
 | Email            | tanaya.datar@mail.utoronto.ca |
 
+## Assignment 1
+
+| #           | Entry | Date |
+|------------------|-------------|-------------|
+|1.| [Assignment 1- Dataset Selection](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Dataset-Selection)| _Wednesday, 28th January - Tuesday, 3rd February, 2026_ |
+|2.| [Assignment 1- Progress Updates](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Progress-Updates)| _Tuesday, 3rd February - Tuesday, 10th February, 2026_ |
+
+
+
 
 ## Journal
 
@@ -22,6 +31,7 @@
 |6.| [Assignment 1- Dataset Selection](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Dataset-Selection)| _Wednesday, 28th January - Tuesday, 3rd February, 2026_ |
 |7.| [Assignment 1- Progress Updates](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Progress-Updates)| _Tuesday, 3rd February - Tuesday, 10th February, 2026_ |
 |8.| [Class #5 In class notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Class-%235-Notes-%E2%80%90-3rd-February-2025)| _Tuesday, 3rd February, 2026_ |
+
 
 
 
