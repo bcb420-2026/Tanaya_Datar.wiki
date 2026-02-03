@@ -21,12 +21,11 @@
 2. 
 
 
-
-
 ## Homework:
 - Add notes about the papers linked on Quercus to your Journal.
 - Render the normalization notebook
 - Render the differential expression notebook
+- The notebooks have a clean vs bad dataset; plots are raw - WE DO NOT WANT THESE FOR ASSIGNMENTS
 
 ## Notes:
 
