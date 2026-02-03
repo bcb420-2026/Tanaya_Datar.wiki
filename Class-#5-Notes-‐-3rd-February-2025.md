@@ -84,11 +84,11 @@ An MA plot is a scatter plot used to visualize the differences between two sampl
 16. Heatmap -> needs to scale matrix -> scale across genes to highlight samples that are the most different.
 17. If you do not scale it, you get white and red, if u scale it you will see up and down regulation with blue, red and white.
 18. Heatmap is noisy; we should get a clear red and blue; fix this by: 
-* switching off clustering; but sm algo cannot find the clusters properly 
+* switching off clustering- clustering is by pearson method; but sm algo cannot find the clusters properly 
 
 * add factors like brca genotype and add top_annotation; which associates colours with the three variables.
 
-* graph volcano plot
+* graph volcano plot; change from FDR to p value, which improves signal.
 
 
 
