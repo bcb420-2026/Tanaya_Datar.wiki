@@ -13,7 +13,8 @@
 | #           | Entry | Date |
 |------------------|-------------|-------------|
 |1.| [Assignment 1- Dataset Selection](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Dataset-Selection)| _Wednesday, 28th January - Tuesday, 3rd February, 2026_ |
-|2.| [Assignment 1- Progress Updates](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Progress-Updates)| _Tuesday, 3rd February - Tuesday, 10th February, 2026_ |
+|2.| [Assignment 1- Office Hours and Questions](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Office-Hours---General-Questions)| _Tuesday, 3rd February - Tuesday, 10th February, 2026_ |
+|3.| [Assignment 1- Progress Updates](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Progress-Updates)| _Tuesday, 3rd February - Tuesday, 10th February, 2026_ |
 
 
 
