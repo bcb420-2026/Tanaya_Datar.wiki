@@ -1,7 +1,7 @@
 ## Topics we covered:
 ## Normalization
 
-1. Need to normalize data
+1. What is the need to normalize data
 2. Technological Variation
 3. Biological Variation
 4. Normalization by library size
@@ -16,18 +16,13 @@
 5. Plotting BCV
 6. Creating Volcano Plots
 
-## Heatmaps
-1. 
-2. 
-
-
 ## Homework:
 - Add notes about the papers linked on Quercus to your Journal.
 - Render the normalization notebook
 - Render the differential expression notebook
 - The notebooks have a clean vs bad dataset; plots are raw - WE DO NOT WANT THESE FOR ASSIGNMENTS
 
-## Notes:
+# Notes:
 
 # Normalization:
 
