@@ -1,4 +1,0 @@
-Time Taken:
-
-Time Expected:
-
