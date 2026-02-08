@@ -6,7 +6,7 @@ _Time Duration: 27th January, 2026 - 10th February, 2026_
 1. To set up the R notebook, I ran the following command in my command line:
 
 ```
-docker run -d -p 8787:8787 -e PASSWORD=quiz123 --name bcb420_assignment1 -v C:\bcb420_quiz:/home/rstudio/projects risserlin/bcb420-base-image:winter2026
+docker run -d -p 8787:8787 -e PASSWORD=quiz123 --name bcb420_assignment1 -v C:\bcb420_assignment1:/home/rstudio/projects risserlin/bcb420-base-image:winter2026
 ```
 
 2. I then opened the RStudio port http://localhost:8787  and entered my credentials.
