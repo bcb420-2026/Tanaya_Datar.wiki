@@ -11,7 +11,7 @@ docker run -d -p 8787:8787 -e PASSWORD=quiz123 --name bcb420_assignment1 -v C:\b
 
 2. I then opened the RStudio port http://localhost:8787  and entered my credentials.
 
-3. I then created a new R Notebook.
+3. I then created a new R Notebook, and saved it as A1_TanayaDatar.Rmd.
 
 Since this assignment relied on knitting this notebook as per these instructions:
 
