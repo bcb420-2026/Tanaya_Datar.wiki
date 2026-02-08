@@ -23,9 +23,16 @@ Before handing in your assignment test that it will compile with our docker by r
 docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename
 ```
 I need to make sure after each section, I try to compile it, to identify errors initially.
+I do so by running this code:
+
+```
+docker run --rm -it -v C:\bcb420_assignment1:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2026 /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A1_TanayaDatar.Rmd',output_file='/home/rstudio/projects/A1_TanayaDatar.html')" > processing_output.txt
+```
 
 
+### 2. Setting up code for Rmarkdown
 
+Based on the lecture guided by the TAs, I created the header, the table of contents, the bibliography section for the R Notebook.
 
 
 
