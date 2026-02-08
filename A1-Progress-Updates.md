@@ -1,5 +1,34 @@
-Time Expected:
+_Time Duration: 27th January, 2026 - 10th February, 2026_
+
+8th February, 2026:
+### Setting up my R Notebook:
+
+1. To set up the R notebook, I ran the following command in my command line:
+
+```
+docker run -d -p 8787:8787 -e PASSWORD=quiz123 --name bcb420_assignment1 -v C:\bcb420_quiz:/home/rstudio/projects risserlin/bcb420-base-image:winter2026
+```
+
+2. I then opened the RStudio port http://localhost:8787  and entered my credentials.
+
+3. I then created a new R Notebook.
+
+Since this assignment relied on knitting this notebook as per these instructions:
+
+```
+We will be pulling your repos and compiling your notebooks as well. Make sure that all additional packages not in the base docker image are checked for and installed if needed.
+
+Before handing in your assignment test that it will compile with our docker by running the following command:
+
+docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename
+```
+I need to make sure after each section, I try to compile it, to identify errors initially.
 
 
-Time Taken:
+
+
+
+
+# Good practices:
+1. Compiling the notebook after each section was a good practice, as it allowed me to understand where I might be making mistakes, instead of compiling it at the end, and not knowing where the error is.
 
