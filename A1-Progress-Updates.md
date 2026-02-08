@@ -1,7 +1,7 @@
 _Time Duration: 27th January, 2026 - 10th February, 2026_
 
-8th February, 2026:
-### Setting up my R Notebook:
+# 8th February, 2026:
+## Setting up my R Notebook:
 
 1. To set up the R notebook, I ran the following command in my command line:
 
@@ -30,12 +30,12 @@ docker run --rm -it -v C:\bcb420_assignment1:/home/rstudio/projects --user rstud
 ```
 
 
-### 2. Setting up code for Rmarkdown
+## Setting up code for Rmarkdown
 
-Based on the lecture guided by the TAs, I created the header, the table of contents, the bibliography section for the R Notebook.
+Based on the lecture guided by the TAs and the example assignments, I created the header, the table of contents, the bibliography section for the R Notebook.  The TAs mentioned having show/hide section for code, and having the table of contents collapsible and scrollable. I used these two [resources](https://stackoverflow.com/questions/67877935/how-to-make-a-table-of-contents-that-can-be-scrolled-manually-in-rmarkdown), to include those [features](https://yihui.org/rmarkdown-cookbook/hook-scroll).
 
 
 
-# Good practices:
+## Good practices:
 1. Compiling the notebook after each section was a good practice, as it allowed me to understand where I might be making mistakes, instead of compiling it at the end, and not knowing where the error is.
 
