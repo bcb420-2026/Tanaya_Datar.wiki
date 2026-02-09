@@ -34,6 +34,13 @@ docker run --rm -it -v C:\bcb420_assignment1:/home/rstudio/projects --user rstud
 
 Based on the lecture guided by the TAs and the example assignments, I created the header, the table of contents, the bibliography section for the R Notebook.  The TAs mentioned having show/hide section for code, and having the table of contents collapsible and scrollable. I used these two [resources](https://stackoverflow.com/questions/67877935/how-to-make-a-table-of-contents-that-can-be-scrolled-manually-in-rmarkdown), to include those [features](https://yihui.org/rmarkdown-cookbook/hook-scroll).
 
+## Introduction + General Overview of Paper
+
+I started by reading the paper, understanding the motive behind the paper. This paper uses 4 cell lines, and looks at 4 different conditions as well. It is important for me to keep in mind, what conditions I want to focus on for differential analysis.
+
+## Data Processing and Filtering of genes
+
+
 
 
 ## Good practices:
