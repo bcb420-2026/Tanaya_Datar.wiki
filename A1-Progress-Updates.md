@@ -42,15 +42,48 @@ I then wrote the following:
 - The General Overview Section
 - Why I choose this dataset section
 
-9th February, 2026:
-## Data Processing and Filtering of genes
+# 9th February, 2026:
+## Identifier Mapping
 
--
+- The original mapping had duplicate HGNC symbols.
+- I could filter out genes like snoRNAs, or lnRNA's which I am sure will not contribute to the process.
+- However, for genes which should not be filtered out, I needed to deal with these duplicates.
+- In order to do so, I wanted to write a function which will deal with this and give me the finished matrix.
+
+This was my pipeline:
+
+1. Remove pseudogenes/ snoRNAs
+2. Find rows which have duplicates HGNC symbols
+3. Store the row data in a temporary variable
+4. Remove those duplicated rows entirely
+5. Remove the ENSENBL IDS columns
+6. Make the HGNC symbols the rownames
+7. Now take the temp variable and perform column wise operations to get the average expression
+8. Add these new average rows to the data frame.
+
+I knew this was going to be a lengthy process, so I used dplyr to make the function more concise.
+I initially created a dummy dataset, and then worked on the function using that. This is a good practice for later projects, so that instead of dealing with real data, I can work on mock data until I know my function works.
 
 
+## Difference in PCA vs MDS
+
+Although the plots look pretty similar, PCA and MDS do have differences, particularly in their assumptions. I found this website to be a great resource for [that](https://rpubs.com/folwalsh/mdspca).
 
 
+## Potential Problems with this dataset:
 
-## Good practices:
+I believe the number of differentially expressed genes is too high, however, the in the MDS plots, the samples cluster well. This is a something to think about. As I am dealing with multiple cell lines and multiple conditions, filtering of low expression genes maybe a possible problem.
+
+
+# Good practices:
 1. Compiling the notebook after each section was a good practice, as it allowed me to understand where I might be making mistakes, instead of compiling it at the end, and not knowing where the error is.
+
+# Takeaways from Assignment 1
+
+1. You should definitely start the Assignment, atleast planning out what you want to, atleast 3 weeks before.
+2.  Making your code and Rmarkdown readable is a skill, which can only be acquired by working on different projects. It is not a skill you can master in a day.
+3. The biggest thing I learnt, is that in data analysis, you must be able to infer plots or data, and make conclusions about the dataset.
+You can follow the code and generate a MDS plot, but what does it tell me about my dataset? What tweaks should I make?
+That is very important.
+
 
