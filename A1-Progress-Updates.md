@@ -69,12 +69,6 @@ I initially created a dummy dataset, and then worked on the function using that.
 
 Although the plots look pretty similar, PCA and MDS do have differences, particularly in their assumptions. I found this website to be a great resource for [that](https://rpubs.com/folwalsh/mdspca).
 
-
-## Potential Problems with this dataset:
-
-I believe the number of differentially expressed genes is too high, however, the in the MDS plots, the samples cluster well. This is a something to think about. As I am dealing with multiple cell lines and multiple conditions, filtering of low expression genes maybe a possible problem.
-
-
 # Good practices:
 1. Compiling the notebook after each section was a good practice, as it allowed me to understand where I might be making mistakes, instead of compiling it at the end, and not knowing where the error is.
 
