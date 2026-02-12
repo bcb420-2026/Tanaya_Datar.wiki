@@ -69,6 +69,13 @@ I initially created a dummy dataset, and then worked on the function using that.
 
 Although the plots look pretty similar, PCA and MDS do have differences, particularly in their assumptions. I found this website to be a great resource for [that](https://rpubs.com/folwalsh/mdspca).
 
+## Checking Submission
+
+```
+PS C:\bcb420_assignment1> docker run --rm -it -v C:/bcb420_assignment1:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2026 /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A1_TanayaDatar.Rmd',output_file='/home/rstudio/projects/A1_TanayaDatar.html')" > A1_TD_out.txt
+```
+I ran the following command, and it worked! For some reason I was getting this weird biomart error. So I had to put a timeout on it.
+
 # Good practices:
 1. Compiling the notebook after each section was a good practice, as it allowed me to understand where I might be making mistakes, instead of compiling it at the end, and not knowing where the error is.
 
