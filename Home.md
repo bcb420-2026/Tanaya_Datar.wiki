@@ -32,6 +32,11 @@
 |4.| [Journal - GEO exploration](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-GEO-exploration)| _Tuesday, 27th January, 2026_ 
 |5.| [Journal - Identifier Mapping](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-Identifier-Mapping)| _Tuesday, 3rd February, 2026_ |
 |6.| [Class #5 In class notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Class-%235-Notes-%E2%80%90-3rd-February-2025)| _Tuesday, 3rd February, 2026_ |
+|7.|[Journal- Annotation Sources](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Annotation-Sources)| _Tuesday, 24th February, 2026_|
+
+
+
+
 
 
 
