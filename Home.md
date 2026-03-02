@@ -17,7 +17,11 @@
 |3.| [Assignment 1- Dataset Curation](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Dataset-Curation)|_Saturday, 7th February, 2026_|
 |4.| [Assignment 1- Progress Updates](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A1-Progress-Updates)| _Tuesday, 3rd February - Tuesday, 10th February, 2026_ |
 
+## Assignment 2
 
+| #           | Entry | Date |
+|------------------|-------------|-------------|
+|1.| [Assignment 2- Office Hours and Questions](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A2-Office-Hours-and-General-Questions)| _Thursday, 26th February - Tuesday, 10th March, 2026_ |
 
 
 
