@@ -7,4 +7,5 @@
 
 1. I started off by going through all the material from the past two weeks of lecture.
 2. I also went through the notebooks, and tried to understand the material.
+3. The professor recommends we use the GMT file for thresholded and non thresholded analysis, gprofiler can be used with a GMT file.
 
