@@ -68,7 +68,24 @@ The number of genes that overlap in our query and the geneset have also reduced 
 
 ### **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
+I looked at the TFEC column across all genesets retuned, but saw that it was not annotated in any of the pathways. This was surprising. But this could be because we have limited genesets to be between 5 and 200. Let include all genesets and try to find TFEC again.
 
+We observe that TFEC is found in 4+ GO:BP pathways.
+
+The terms associated with it, were:
+1.  response to stimulus
+
+2. positive regulation of biological process
+
+3. immune response-regulating cell surface receptor signaling
+
+4. cellular response to stimulus
+
+
+**_Inference:_**
+
+Each of the genesets have more than 3000+ genes indicating that these are broad pathways.
+TFEC is involved in broad immune/regulatory processes, not in specific narrow pathways
 
 
 ## References
