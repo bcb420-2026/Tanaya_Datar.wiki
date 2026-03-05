@@ -1,1 +1,43 @@
-Test
+* Date: 5th March, 2026
+* Estimated Time: 1 hours
+* Time Taken: 3 hours
+
+***
+
+# Objective:
+To understand how to perform network and pathway enrichment analysis using G:Profiler using a list of genes.
+
+***
+# Task:
+Using the list of genes as our query set, we will use [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) to perform enrichment analysis with the Reactome, GO: Biologoical Process, and Wiki Pathways datasets using Benjamini Hochberg FDR correction method.
+
+<img width="860" height="450" alt="image" src="https://github.com/user-attachments/assets/5533c72f-c702-4436-921a-db2d6165b399" />
+
+
+***
+# [G:Profiler](https://biit.cs.ut.ee/gprofiler/gost)
+
+***
+
+## **1. What is the top term returned in each data source?**
+
+
+
+
+
+## **2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)**
+
+## **3. How many genes from our query are found in the above genesets?**
+
+## **4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
+
+## **5. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
+
+## **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
+
+
+
+
+## References
+
+1. Reimand J, Kull M, Peterson H, Hansen J, Vilo J. g:Profiler--a web-based toolset for functional profiling of gene lists from large-scale experiments. Nucleic Acids Res. 2007 Jul;35(Web Server issue):W193-200. doi: 10.1093/nar/gkm226. Epub 2007 May 3. PMID: 17478515; PMCID: PMC1933153.
