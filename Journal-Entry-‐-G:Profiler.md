@@ -19,21 +19,35 @@ Using the list of genes as our query set, we will use [g:profiler](https://biit.
 
 ***
 
-## **1. What is the top term returned in each data source?**
+### **1. What is the top term returned in each data source?**
+
+
+|ID| Source |Term ID |Term Name |padj (query_1)|
+|----------|----------|----------|----------|----------|
+|  1. | GO:BP   | GO:0002376   |  immune system process | 6.417×10-149  |
+|  2. | Reactome   | REAC:R-HSA-1682  | Immune System|  1.926×10-75 |
+| 3.  | WikiPathways   | WP:WP3945 | TYROBP causal network in microglia  | 1.259×10-21  |
+
+### **2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)**
+
+The number of genes in each genesets can be reported by looking at the T, U and Q section of the results.
+
+|ID| Source |GeneSet |Number of genes in geneset | How many genes from our query are found in the above genesets|
+|----------|----------|----------|----------|----------|
+|  1. | GO:BP   | immune system process | 2871|  291|
+|  2. | Reactome   | Immune System|  2085| 217|
+| 3.  | WikiPathways   |TYROBP causal network in microglia  | 60  |27 |
 
 
 
 
+### **3. How many genes from our query are found in the above genesets?**
 
-## **2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)**
+### **4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
 
-## **3. How many genes from our query are found in the above genesets?**
+### **5. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
 
-## **4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
-
-## **5. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
-
-## **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
+### **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
 
 
