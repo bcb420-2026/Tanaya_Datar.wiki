@@ -32,20 +32,39 @@ Using the list of genes as our query set, we will use [g:profiler](https://biit.
 
 The number of genes in each genesets can be reported by looking at the T, U and Q section of the results.
 
-|ID| Source |GeneSet |Number of genes in geneset | How many genes from our query are found in the above genesets|
+|ID| Source |GeneSet |Number of genes in geneset |
+|----------|----------|----------|----------|
+|  1. | GO:BP   | immune system process | 2871| 
+|  2. | Reactome   | Immune System|  2085| 
+| 3.  | WikiPathways   |TYROBP causal network in microglia  | 60  |
+
+
+
+### **3. How many genes from our query are found in the above genesets?**
+
+|ID| Source |GeneSet |Number of genes in geneset | Number of Genes from our query found in the genesets|
 |----------|----------|----------|----------|----------|
 |  1. | GO:BP   | immune system process | 2871|  291|
 |  2. | Reactome   | Immune System|  2085| 217|
 | 3.  | WikiPathways   |TYROBP causal network in microglia  | 60  |27 |
 
 
-
-
-### **3. How many genes from our query are found in the above genesets?**
-
 ### **4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
 
-### **5. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
+We can do this by moving the slide bar above our results section. We do observe a change in results from what we saw previously in 2 databases, while WikiPathways top result stays the same. The new results are:
+
+|ID| Source |Term ID |Term Name |padj (query_1)|
+|----------|----------|----------|----------|----------|
+|  1. | GO:BP   | GO:0019882|  antigen processing and presentation | 1.087×10-39 |
+|  2. | Reactome   | REAC:R-HSA-1989|  Immunoregulatory interactions between a Lymphoid and non-Lymphoid Cell|  1.046×10-27 |
+| 3.  | WikiPathways   | WP:WP3945 | TYROBP causal network in microglia | 1.259×10-21  |
+
+
+The number of genes that overlap in our query and the geneset have also reduced to around 40. We can also see the pathways/ gene sets have become more specific than a broader "immune system" result we got previously.
+
+
+### **5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
+
 
 ### **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
