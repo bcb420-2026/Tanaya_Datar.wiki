@@ -65,6 +65,15 @@ The number of genes that overlap in our query and the geneset have also reduced 
 
 ### **5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 
+As per the Zhang et al. paper (2), there are four different ovarian cancer subtypes:
+
+1. Immunoreactive: Characterized by High immune activity and has T cell signaling, antigen binding, immune response as enriched pathways.
+2. Differentiated: Characterized by Cell maturation, development  and has differentiation, morphogenesis as enriched pathways.
+3. Proliferative: Characterized by High growth/replication and has as Cell cycle, DNA replication, mitosis enriched pathways.
+4. Mesenchymal: Characterized by EMT, migration and has Extracellular matrix, migration as enriched pathways.
+
+By observing our results from Question 1 and Question 4, particularly as all the terms were immune related, the gene list represents the Immunoreactive subtype.
+
 
 ### **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
@@ -91,3 +100,5 @@ TFEC is involved in broad immune/regulatory processes, not in specific narrow pa
 ## References
 
 1. Reimand J, Kull M, Peterson H, Hansen J, Vilo J. g:Profiler--a web-based toolset for functional profiling of gene lists from large-scale experiments. Nucleic Acids Res. 2007 Jul;35(Web Server issue):W193-200. doi: 10.1093/nar/gkm226. Epub 2007 May 3. PMID: 17478515; PMCID: PMC1933153.
+
+2. Zhang, S., Jing, Y., Zhang, M. et al. Stroma-associated master regulators of molecular subtypes predict patient prognosis in ovarian cancer. Sci Rep 5, 16066 (2015). https://doi.org/10.1038/srep16066
