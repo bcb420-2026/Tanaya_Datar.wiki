@@ -9,3 +9,13 @@
 2. I also went through the notebooks, and tried to understand the material.
 3. The professor recommends we use the GMT file for thresholded and non thresholded analysis, gprofiler can be used with a GMT file.
 
+# 5/3/2026
+
+1. I decided to finish thresholded analysis today.
+
+
+
+# 6/3/2026
+
+
+# 7/3/2026
