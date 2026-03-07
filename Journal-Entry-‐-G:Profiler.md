@@ -9,7 +9,7 @@ To understand how to perform network and pathway enrichment analysis using G:Pro
 
 ***
 # Task:
-Using the list of genes as our query set, we will use [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) to perform enrichment analysis with the Reactome, GO: Biologoical Process, and Wiki Pathways datasets using Benjamini Hochberg FDR correction method.
+Using the list of genes as our query set, we will use [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) to perform enrichment analysis with the Reactome, GO: Biological Process, and Wiki Pathways datasets using Benjamini Hochberg FDR correction method.
 
 <img width="860" height="450" alt="image" src="https://github.com/user-attachments/assets/5533c72f-c702-4436-921a-db2d6165b399" />
 
