@@ -21,3 +21,11 @@ _3. Is WikiPathways a good package for pathway analysis?_
 
 1. Use Assignment 1 subsections in your Assignment 2 to give introduce your dataset.
 2. Use the lab notebooks to understand the analysis portion.
+
+
+### After Class Questions: 3rd March, 2026
+
+Notes:
+
+1. Use GMT file for both thresholded and non-thresholded analysis.
+
