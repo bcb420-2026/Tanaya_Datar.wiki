@@ -86,3 +86,14 @@ In order to deal with this, I changed the limits of the genesets to 15-100. This
 1. I finish generating the code for all parts of the assignment
 2. I will now intepret these graphs, and write how other papers support these results.
 3. Since BMP7 is an enhancer of oncogenic medulloblastoma programs, including stemness, tumor propagation, and chemoresistance, we can justify why we see only enriched programs.
+
+
+## Takeaways from Assignment2
+
+1. There is no default way to conduct thresholded analysis with only a certain tool. You can conduct thresholded analysis using DAVID or g:profiler or any other tool. Similarly, for non-thresholded analysis, you can use fgsea, clusterprofiler2 etc.
+
+2. Using the same GMT file, same filtering of GMT file for thresholded and non-threshold analysis, makes comparison of analysis methods and results easier.
+
+3. Before you do analysis, it is important for you to understand the dataset. What is the design you chose, why did you chose that? How does the conditions in the dataset affect the analysis? That can help you perform analysis.
+
+
