@@ -8,6 +8,22 @@
 1. I started off by going through all the material from the past two weeks of lecture.
 2. I also went through the notebooks, and tried to understand the material.
 3. The professor recommends we use the GMT file for thresholded and non thresholded analysis, gprofiler can be used with a GMT file.
+4. For G:Profiler I chose to keep significant = TRUE.
+
+- What does the significant = TRUE mean?
+Significant = TRUE means that you only want g:profiler to return the geneses that are significant (defined by g:profiler as anything with corrected p-value < 0.05).  It just means that g:profiler returns less results.  If you set it to false then g:profiler will return all sets that had an overlap with your query irrespective of significance
+
+- When I ran g:profiler with significant = FALSE, I got these statistics:
+1. Smallest p value = 8.288728e-06
+2. 2571 results were returned
+3. Top pathway = REGULATION OF NEURON DIFFERENTIATION%GOBP%GO:00 and REGULATION OF OSTEOBLAST DIFFERENTIATION%GOBP%GO:0045667; consistent with results.
+
+- - When I ran g:profiler with significant = TRUE, I got these statistics:
+1. Smallest p value = 4.279272e-06
+2. 88 results were returned
+3. Top pathway = REGULATION OF OSTEOBLAST DIFFERENTIATION%GOBP%, REGULATION OF NEURON DIFFERENTIATION%GOBP%GO:004; consistent with results
+
+Setting significant = TRUE filters out ~97% of your pathways, keeping only those with p < 0.05. The 88 results are much more statistically robust.
 
 # 5/3/2026
 
