@@ -23,6 +23,11 @@
 |------------------|-------------|-------------|
 |1.| [Assignment 2- Office Hours and Questions](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A2-Office-Hours-and-General-Questions)| _Thursday, 26th February - Tuesday, 10th March, 2026_ |
 |2.| [Assignment 2- Progress Updates](https://github.com/bcb420-2026/Tanaya_Datar/wiki/A2-Progress-Updates)| _Thursday, 26th February - Tuesday, 10th March, 2026_ |
+|3.| [Assignment 2- Pre-filtering of GMT file](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Pre%E2%80%90filtering-of-GMT-file)| _Thursday, 26th February - Tuesday, 10th March, 2026_ |
+
+
+
+
 
 
 
