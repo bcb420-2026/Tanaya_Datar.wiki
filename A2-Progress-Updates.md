@@ -104,6 +104,66 @@ In order to deal with this, I changed the limits of the genesets to 15-100. This
 3. Since BMP7 is an enhancer of oncogenic medulloblastoma programs, including stemness, tumor propagation, and chemoresistance, we can justify why we see only enriched programs.
 
 
+# 9/3/2026
+Creating Enrichment Map
+
+Initially, I generated an Enrichment Map on Cytoscape using the following thresholds:
+
+- **Name:** GSEAmap_BMP7_vs_Control
+- **Analysis Type:** GSEA
+- **Enrichments (positive):**
+  `C:\bcb420_assignment2\GSEA_results\A2_GSEA.GseaPreranked.1773003333293\gsea_report_for_na_pos_1773003333293.tsv`
+- **Enrichments (negative):**
+  `C:\bcb420_assignment2\GSEA_results\A2_GSEA.GseaPreranked.1773003333293\gsea_report_for_na_neg_1773003333293.tsv`
+- **GMT File:** `...\Human_GOBP_AllPathways_noPFOCR_no_GO_iea_September_01_2025_symbol.gmt`
+- **Ranks File:** `...\gene_ranks.rnk`
+- **Expression Data:** `...\normalized_counts.txt`
+- **Phenotypes:** Positive - BMP7, Negative - Control
+- **FDR Q-value Cutoff:** 0.05
+- **P value Cutoff** 1.0 (DEFAULT)
+
+
+***
+<img width="685" height="585" alt="image" src="https://github.com/user-attachments/assets/5d0412f6-50ce-4339-9b7a-7529d9578455" />
+
+***
+**Figure 1: Screenshot of generating an Enrichment Map in Cytoscape using the EnrichmentMap App. The red box in the upper right corner highlights our parameters when creating our enrichment map such as enrichment positive and negative files, GMT file, Ranked gene file, Expression Counts, and Phenotypes. The lower left red box indicates that this enrichment map was created without AutoAnnotate, without any annotation. Only gene-sets significantly enriched at a value of 0.05 or less will be displayed on the map**
+
+
+Running the EnrichmentMap with the parameters in Figure 1 generates a network as in Figure 2.
+
+<img width="956" height="392" alt="image" src="https://github.com/user-attachments/assets/fee35120-a117-4637-b41b-4766ff8c7a1d" />
+
+**Figure 2: GSEA Cytoscape Network of BMP7-Induced Pathways in Medulloblastoma. Pathway enrichment network showing significantly upregulated gene sets (orange nodes, FDR < 0.05) in BMP7-treated medulloblastoma cells compared to control. Node size reflects the number of genes in each pathway; edges (lines) represent shared genes between pathways.**
+
+***
+ **INFERENCE**
+   
+ 1. **Extensive network of interconnected pathways** - The diagram displays a highly dense network with numerous orange nodes, indicating that BMP7 upregulates a wide array of biological processes in medulloblastoma cells
+
+2. **Significant pathway overlap and clustering** - Multiple gene sets share common genes, as evidenced by the interconnected edges linking nodes, suggesting BMP7 activates coordinated, functionally-related pathways rather than isolated processes, motivating us to use AutoAnnotate.
+
+3. **Absence of negative enrichments** - This is surprising. No blue nodes appear in the network, indicating that BMP7 treatment does not suppress statistically significant gene set programs at FDR < 0.05. However, if we relax our FDR < 0.2, and make our p-value stringent p-value < 0.01 as we have done in the assignment, we see the blue nodes appear. This is because in our rank file, our strongest signals are skewed towards up-regulation (NES 2.3-2.5, FDR < 0.05) and nothing passes correction in my downregulated set(NES 1.8, FDR > 0.1) This could be experimental or sample related but it also could be biological. 
+
+- We can hypothesize it is biological since Ohata et al. can support this: **BMP7-SMAD signaling works through direct transcriptional activation of osteogenic and stemness pathways (strong signals),** while the downregulation appears to be a secondary consequence of lineage commitment rather than direct SMAD-mediated repression (weaker signals). 
+
+- We can also hypothesize that for our model design, because we selected to look at BMP7 vs Control in only one cell line CHLA01 cell line (3 CHLA01-BMP samples) (See Assignment 1 for reasoning), as opposed to the four cell lines used in Ohata et al, **this likely reduced our statistical power to detect significant negative enrichments after multiple testing correction.**
+
+
+## **Conclusion:**
+
+**To capture repressed pathways and account for this asymmetry, I generated the EnrichmentMap using relaxed thresholds of FDR < 0.2 compensated by a more stringent p-value cutoff of < 0.01. While generating a map from strict FDR < 0.05 is a valid strategy, given the uncertainty around whether these differences are sample-related or biological, I considered it more meaningful to include the repressed gene sets in our analysis rather than exclude them entirely.**
+
+***
+
+
+<img width="767" height="498" alt="image" src="https://github.com/user-attachments/assets/f6f920c5-e358-445b-bd9c-56071d13ab26" />
+
+**Figure 3: GSEA Cytoscape Network of BMP7-Induced Pathways in Medulloblastoma. Pathway enrichment network showing significantly upregulated gene sets (orange nodes, FDR < 0.1) in BMP7-treated medulloblastoma cells compared to control. Node size reflects the number of genes in each pathway; edges (lines) represent shared genes between pathways. As opposed to Figure 2 (FDR < 0.05), we see the presence of blue nodes (Control).**
+
+
+***
+
 ## Takeaways from Assignment2
 
 1. There is no default way to conduct thresholded analysis with only a certain tool. You can conduct thresholded analysis using DAVID or g:profiler or any other tool. Similarly, for non-thresholded analysis, you can use fgsea, clusterprofiler2 etc.
