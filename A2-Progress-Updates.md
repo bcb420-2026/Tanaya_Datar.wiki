@@ -164,6 +164,28 @@ Running the EnrichmentMap with the parameters in Figure 1 generates a network as
 
 ***
 
+# 10/3/2026
+
+Ran this docker command:
+
+```
+PS C:\Users\Tanaya> docker run --rm -it -v C:/bcb420_assignment2:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2026 /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2_TanayaDatar.Rmd',output_file='/home/rstudio/projects/A2_TanayaDatar.html')" > A2_TD_out.txt
+
+```
+It worked!
+
+```
+utput file: A2_TanayaDatar.knit.md
+
+/usr/bin/pandoc +RTS -K512m -RTS A2_TanayaDatar.knit.md --to html4 --from markdown+autolink_bare_uris+tex_math_single_backslash --output /home/rstudio/projects/A2_TanayaDatar.html --lua-filter /usr/local/lib/R/site-library/rmarkdown/rmarkdown/lua/pagebreak.lua --lua-filter /usr/local/lib/R/site-library/rmarkdown/rmarkdown/lua/latex-div.lua --lua-filter /usr/local/lib/R/site-library/rmarkdown/rmarkdown/lua/table-classes.lua --embed-resources --standalone --variable bs3=TRUE --section-divs --table-of-contents --toc-depth 2 --variable toc_float=1 --variable toc_selectors=h1,h2 --variable toc_collapsed=1 --variable toc_smooth_scroll=1 --variable toc_print=1 --template /usr/local/lib/R/site-library/rmarkdown/rmd/h/default.html --highlight-style tango --number-sections --variable theme=flatly --mathjax --variable 'mathjax-url=https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML' --include-in-header /tmp/RtmpY1l5Fu/rmarkdown-str14bd139b8.html --variable code_folding=hide --variable code_menu=1 --citeproc 
+[WARNING] Deprecated: --highlight-style. Use --syntax-highlighting instead.
+
+Output created: home/rstudio/projects/A2_TanayaDatar.html
+[?25h> 
+[?25h
+
+```
+
 ## Takeaways from Assignment2
 
 1. There is no default way to conduct thresholded analysis with only a certain tool. You can conduct thresholded analysis using DAVID or g:profiler or any other tool. Similarly, for non-thresholded analysis, you can use fgsea, clusterprofiler2 etc.
