@@ -23,10 +23,10 @@ Using the ranked list of genes as our query set, we will use GSEA to perform enr
 
 # Running GSEA
 
-I ran GSEA using the desktop application with the following options:
+I ran GSEA using the desktop application with the following options, following this [tutorial:](https://baderlab.github.io/CBW_Pathways_2020/gsea-lab.html)
 
 
-
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/ca21bfbf-71a7-4bf7-a58a-690e3c9a2d82" />
 
 
 ***
