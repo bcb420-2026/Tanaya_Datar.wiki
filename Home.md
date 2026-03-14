@@ -47,7 +47,9 @@
 |6.| [Class #5 In class notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Class-%235-Notes-%E2%80%90-3rd-February-2025)| _Tuesday, 3rd February, 2026_ |
 |7.|[Journal- Annotation Sources](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Annotation-Sources)| _Tuesday, 24th February, 2026_|
 |8.| [Class #8 In class notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Class-%238-Notes-%E2%80%90-3rd-March-2025)|_Tuesday, 3rd March, 2026_ |
-|9. | [Journal - G:Profiler](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-G:Profiler) | _Tuesday, 10th February, 2026_|
+|9. | [Journal - G:Profiler](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-G:Profiler) | _Tuesday, 10th March, 2026_|
+|10. | [Journal - GSEA](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-GSEA) | _Tuesday, 17th March, 2026_|
+
 
 
 
