@@ -61,11 +61,11 @@ What is the top gene associated with this geneset.
 
 |Index | Sub-type | Top Gene Set | p-value |  ES | NES| FDR| Genes in leading edge | Top gene associated with geneset|
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|
-|  1. | Mesenchymal   | 
-|  2. | Immunoreactive | 
-
+|  1. | Mesenchymal   | HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION |0.000|0.86|2.60|0.000| ~85 genes (56% of the 152 genes in the gene set) | FBN1|
+|  2. | Immunoreactive | HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE |0.000| -0.85| -3.02| 0.000| ~60 genes (72% of the 82 genes in the gene set) |PROCR|
 
 
 
 ## References
+1.  Ruth Isserlin, Bader Lab. CBW Pathways Workshop. Module 2 - GSEA. https://baderlab.github.io/CBW_Pathways_2020/gsea-lab.html
 
