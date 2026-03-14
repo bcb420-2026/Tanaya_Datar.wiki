@@ -21,12 +21,16 @@ Using the ranked list of genes as our query set, we will use GSEA to perform enr
 
 * gene set permutation
 
+# Running GSEA
+
+I ran GSEA using the desktop application with the following options:
+
 
 
 
 
 ***
-#GSEA
+# GSEA
 
 ***
 
