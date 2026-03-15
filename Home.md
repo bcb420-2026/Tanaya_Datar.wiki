@@ -44,8 +44,8 @@
 |3. |[Journal Entry I - Docker](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Docker-%E2%80%90-Homework-Assignment)| _Friday, 9th January, 2026_ |
 |4.| [Journal Entry II - GEO exploration](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-GEO-exploration)| _Tuesday, 27th January, 2026_ 
 |5.| [Journal Entry III - Identifier Mapping](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-Identifier-Mapping)| _Tuesday, 3rd February, 2026_ |
-|5.| [Journal Entry IV - Normalization]()| _Tuesday, 3rd February, 2026_ |
-|6.| [Journal Entry V - Differential Expression]()| _Tuesday, 3rd February, 2026_ |
+|5.| [Journal Entry IV - Normalization](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-Normalization)| _Tuesday, 3rd February, 2026_ |
+|6.| [Journal Entry V - Differential Expression](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-Differential-Expression)| _Tuesday, 3rd February, 2026_ |
 |7.|[Journal VI- Annotation Sources](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Annotation-Sources)| _Tuesday, 24th February, 2026_|
 |8. | [Journal VII - G:Profiler](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-G:Profiler) | _Tuesday, 10th March, 2026_|
 |9. | [Journal VIII - GSEA](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-GSEA) | _Tuesday, 17th March, 2026_|
