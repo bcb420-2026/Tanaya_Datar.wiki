@@ -30,8 +30,7 @@
 
 | #           | Entry | Date |
 |------------------|-------------|-------------|
-|2.| [Assignment 3- Progress Updates]()| _Thursday, 12th March - Tuesday, 24th March, 2026_ |
-
+|2.| [Assignment 3- Progress Updates](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Assignment-3-%E2%80%90-Progress-Updates)| _Thursday, 12th March - Tuesday, 24th March, 2026_ |
 
 
 
