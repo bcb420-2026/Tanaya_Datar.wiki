@@ -26,10 +26,11 @@
 |3.| [Assignment 2- Pre-filtering of GMT file](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Pre%E2%80%90filtering-of-GMT-file)| _Thursday, 26th February - Tuesday, 10th March, 2026_ |
 
 
+## Assignment 3
 
-
-
-
+| #           | Entry | Date |
+|------------------|-------------|-------------|
+|2.| [Assignment 3- Progress Updates]()| _Thursday, 12th March - Tuesday, 24th March, 2026_ |
 
 
 
