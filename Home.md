@@ -51,13 +51,13 @@
 |9. | [Journal VIII - GSEA](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-GSEA) | _Tuesday, 17th March, 2026_|
 
 
-## Class Notes
+## Miscellaneous
 
 | #           | Entry | Date |
 |------------------|-------------|-------------|
-|1.| [Class #5 In class notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Class-%235-Notes-%E2%80%90-3rd-February-2025)| _Tuesday, 3rd February, 2026_ |
-|2.| [Class #8 In class notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Class-%238-Notes-%E2%80%90-3rd-March-2025)|_Tuesday, 3rd March, 2026_ |
-
+|1.| [R Basics Notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/R-Basics-Quiz-Notes)|_5th January, 2026_ - _20th January,2026_ |
+|2.| [Class #5 In class notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Class-%235-Notes-%E2%80%90-3rd-February-2025)| _Tuesday, 3rd February, 2026_ |
+|3.| [Class #8 In class notes](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Class-%238-Notes-%E2%80%90-3rd-March-2025)|_Tuesday, 3rd March, 2026_ |
 
 
 
