@@ -1,6 +1,6 @@
 **Name:** _Tanaya Datar_
 
-**Date:** _January 5, 2026, January 20, 2026_
+**Date:** _January 5, 2026 - January 20, 2026_
 
 **Estimated Time:** _10 hours_
 
