@@ -121,3 +121,24 @@ order(v)
 # Practice Quiz Notes:
 
 * grep always returns a vector
+* grep needs a pattern in "" which it will try to find
+* [^0-9] vs ^[0-9]; not 0-9 vs starts with 0-9
+* which () <- returns indices that match the condition inside
+* Although in Python it is len(), here it is length()
+* gsub() <- searches for a position in a string and replaces it with a pattern
+
+```
+text < - "I love dogs"
+gsub("love", "like", text)
+text
+> "I like dogs"
+
+
+text <- "I love apples. Apples are tasty"
+gsub("apples", "oranges", text, ignore.case = TRUE)
+text
+> "I love oranges. oranges are tasty"
+
+```
+* sub() vs gsub(): sub() only replaces the first instance of that string/pattern
+* If 2 vectors have the same length, then operations like +,-, / are all element wise operations
