@@ -1,10 +1,45 @@
+### Overall Time Taken: 2 hrs
 
+## Steps Completed:
+
+## 1. Setting up the book
+_**Time Taken: 30 minutes**_
+
+1. I added the DE repo by the following the code below and then checked if that was successful:
+
+```
+PS C:\Users\Tanaya\OneDrive - University of Toronto\4Y\4W\BCB420\REPO\HW2> git remote add external https://github.com/bcb420-2026/Exercise_differential_expression
+
+PS C:\Users\Tanaya\OneDrive - University of Toronto\4Y\4W\BCB420\REPO\HW2> git remote -v
+external        https://github.com/bcb420-2026/Exercise_differential_expression.git(fetch)
+external        https://github.com/bcb420-2026/Exercise_differential_expression.git (push)
+origin  https://github.com/bcb420-2026/Tanaya_Datar.git (fetch)
+origin  https://github.com/bcb420-2026/Tanaya_Datar.git (push)
+
+```
+
+2. I then added the repository as a subtree by the following code, and then rendered the notebook in RStudio.:
+
+```
+PS C:\Users\Tanaya\OneDrive - University of Toronto\4Y\4W\BCB420\REPO> git subtree add --prefix=in_class_exercises/differential_expression external_exercise4 main --squash
+git fetch external main
+remote: Enumerating objects: 79, done.
+remote: Counting objects: 100% (79/79), done.
+remote: Compressing objects: 100% (60/60), done.
+remote: Total 79 (delta 23), reused 66 (delta 15), pack-reused 0 (from 0)
+Unpacking objects: 100% (79/79), 387.07 KiB | 815.00 KiB/s, done.
+From https://github.com/bcb420-2026/Exercise_differential_expression
+ * branch            main       -> FETCH_HEAD
+ * [new branch]      main       -> external/main
+Added dir 'HW2/in_class_exercises/using_geometadb'
+```
 # Overview
 
-### 1. I recall in the lecture that the Professor mentioned that she primarily uses edgeR for her analysis. Online, on Bioconductor Forums and Reddit, most people use edgeR and DESEQ2.  I think more than considering which library is easier, it is important to understand the use of each library, and the model each library is based on for differential analysis.
+1. I recall in the lecture that the Professor mentioned that she primarily uses edgeR for her analysis. Online, on Bioconductor Forums and Reddit, most people use edgeR and DESEQ2.  I think more than considering which library is easier, it is important to understand the use of each library, and the model each library is based on for differential analysis.
 
-### 2.1 - 2.2. We start by reading in the data using the GEOquery library, and once we read in this data, it is a good practice to look at the column names, to understand the structure of the files.
+# Getting the Data
 
+2.1 - 2.2. We start by reading in the data using the GEOquery library, and once we read in this data, it is a good practice to look at the column names, to understand the structure of the files.
 
 ```
 GSE_ID <- "GSE233947"
@@ -30,7 +65,7 @@ names(fc)[1:min(12, ncol(fc))]
 ```
 The dataset has a Gene column, and 9 other sample counts.
 
-### 2.2.1. Let us generate a unified count matrix for all samples i.e. create a gene x count matrix. For Assignment 1, instead of using dplyr, I wrote a for loop, and looped over each file, extracting the associated column. Using dplyr condenses your code and makes it much cleaner, and is something I should learn how to use.
+2.2.1. Let us generate a unified count matrix for all samples i.e. create a gene x count matrix. For Assignment 1, instead of using dplyr, I wrote a for loop, and looped over each file, extracting the associated column. Using dplyr condenses your code and makes it much cleaner, and is something I should learn how to use.
 
 
 ```
@@ -46,7 +81,7 @@ storage.mode(counts) <- "integer"
 
 ```
 
-### 2.3 The file names for all 9 samples, contains the treatment conditions. We can generate a metadata table, so that we can link each sample to its respective treatment conditions.
+2.3 The file names for all 9 samples, contains the treatment conditions. We can generate a metadata table, so that we can link each sample to its respective treatment conditions.
 
 ```
 #design matrix - 
@@ -59,7 +94,7 @@ meta <- data.frame(samples, cellline, treatment)
 
 ```
 
-### 2.4 Let us now perform Identifier Mapping. Our counts data matrix only contains ENSEMBL IDs as rownames but does not have HGNC gene symbols. Let us use package biomaRt and map each ENSEMBL ID to its HGNC symbol.
+2.4 Let us now perform Identifier Mapping. Our counts data matrix only contains ENSEMBL IDs as rownames but does not have HGNC gene symbols. Let us use package biomaRt and map each ENSEMBL ID to its HGNC symbol.
 
 
 ```
@@ -89,11 +124,13 @@ kable_head(counts_mapped[, 1:min(8, ncol(counts_mapped))], 5, paste(": mapped ta
 }
 
 ````
-### 3. Low read counts indicate technical variation, and do not contribute to our dataset meaningfully. Let us filter these genes, by quality control.
+# QC, filtering and identifier mapping
+
+3. Low read counts indicate technical variation, and do not contribute to our dataset meaningfully. Let us filter these genes, by quality control.
 
 There are two ways to perform quality control, but you need to know what your design model is. Both methods require you to know what primary question you are investigating, and how you will deal with replicates.
 
-### 3.1. Let us use edgeR's filterByExpr function. Here, we declare our model matrix to be treatment+cell line, and we filter by this design.
+3.1. Let us use edgeR's filterByExpr function. Here, we declare our model matrix to be treatment+cell line, and we filter by this design.
 
 
 ```
@@ -110,7 +147,7 @@ dim(dge_f)
 
 ```
 
-### 3.2. We then perform TMM normalization using edgeR library.
+3.2. We then perform TMM normalization using edgeR library.
 
 
 ```
@@ -118,7 +155,7 @@ dge_f <- edgeR::calcNormFactors(dge_f, method = "TMM")
 
 ```
 
-### 3.3. - 3.4. Next, let us generate an MDS plot using the plotMDS function. An MDS plot although looks similar to a PCA plot, differs in the assumption in the distances between samples.
+3.3. - 3.4. Next, let us generate an MDS plot using the plotMDS function. An MDS plot although looks similar to a PCA plot, differs in the assumption in the distances between samples.
 MDS plots help us detect outliers, understand clustering conditions, and helps design our model. We can either color it by treatment
 
 ```
@@ -162,7 +199,7 @@ bty = "n"
 We infer that our samples cluster well, with no clear outliers. However, the NT treatment condition seems to be spaced far away.
 
 
-### 3.5. Applying logCPM via edgeR, allows us to assess our metrics of mean, median, 1st quartile, 3rd quartile, etc, to assess out data quality.
+3.5. Applying logCPM via edgeR, allows us to assess our metrics of mean, median, 1st quartile, 3rd quartile, etc, to assess out data quality.
 
 ```
 lcpm <- edgeR::cpm(dge_f, log = TRUE, prior.count = 1)
@@ -174,12 +211,60 @@ Max.
 ##  -3.235   2.148   3.998   3.847   5.480  16.879
 ```
 
+# Differential expression with limma-voom
+
+* Transforms to log2-CPM with precision weights (voom())
+* Fits a linear model + empirical Bayes moderation
+
+```
+obj <- readRDS("data/d1_qc_objects.rds")
+dge_f <- obj$dge_f
+meta <- obj$meta
+mappings <- obj$mappings
+
+design <- obj$design
+
+v <- limma::voom(dge_f, design, plot = TRUE)
+fit <- limma::lmFit(v, design)
+fit <- limma::eBayes(fit, trend = TRUE)
+
+# Contrasts
+contr <- limma::makeContrasts(
+  `3CTG_vs_NT` = treatment3CTG - treatmentNT,
+  `20CTG_vs_NT` = treatment20CTG - treatmentNT,
+  `20CTG_vs_3CTG` = treatment20CTG - treatment3CTG,
+  levels = design
+)
+
+fit2 <- limma::contrasts.fit(fit, contr)
+fit2 <- limma::eBayes(fit2, trend = TRUE)
 
 
+```
+* We use an additive model, which estimates treatment effects while controlling for baseline differences between cell lines.
 
+* We can visualize these DE genes by a volcano plot
 
+```
+volcano_df <- res_20_vs_nt %>%
+  rownames_to_column("ensembl") %>%
+  mutate(sig = adj.P.Val < 0.05)
 
+ggplot(volcano_df, aes(x = logFC, y = -log10(P.Value), color = sig)) +
+  geom_point(alpha = 0.6) +
+  theme_minimal() +
+  labs(
+    title = "limma-voom: 20CTG vs NT",
+    x = "log2 fold-change",
+    y = "-log10(p-value)"
+  )
 
+```
+**Inference:**
+
+We infer that the DEGs separate very well in the plot, with clear TRUE and FALSE labeled genes. The data looks great.
+
+#5
 
 
 
