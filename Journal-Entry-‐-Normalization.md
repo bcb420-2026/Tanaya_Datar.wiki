@@ -44,7 +44,7 @@ We can visualize our data using two plots:
 1. Box Plots
 2. Density Plots
 
-1. Box Plots
+### Box Plots
 
 We can generate a box plot using the library `tidyverse`
 
@@ -73,7 +73,7 @@ From our pre-normalized box plot we can infer:
 * The range of log-normalized counts is not consistent across samples. 
 * There are some genes with high expression (as indicated by the black dots).
 
-2. Density Plot
+### Density Plot
 
 We can generate a density plot following the code below:
 
@@ -104,8 +104,114 @@ From our pre-normalized density plots we can infer:
 
 This motivates us to normalize our data.
 
+### Normalization Methods
+
+1. Trimmed Mean of M-values (TMM) implemented in the edgeR package
+
+Reasons to use TMM normalization method:
+
+- This method is based on the hypothesis that most genes are not differentially expressed, which aligns with the expectations of our dataset.
+
+- TMM accounts for library size differences and corrects for composition bias, ensuring that expression comparisons across samples are accurate and not skewed by technical variation. 
 
 
+```
+library(edgeR)
+
+dge <- DGEList(counts = counts)
+dge <- calcNormFactors(dge, method = "TMM")
+logcpm <- cpm(dge, log = TRUE, prior.count = 1)
+```
+
+2.  Size Factors implemented in DESEQ2 package
+
+This method finds what “most genes” are doing compared to a typical sample. It adjusts each sample so that the median gene looks the same in all samples.
+
+```
+library(DESeq2)
+
+dds <- DESeqDataSetFromMatrix(countData = counts, colData = meta, design = ~ condition)
+dds <- estimateSizeFactors(dds)
+
+norm_counts <- counts(dds, normalized = TRUE)
+```
+
+***
+# Worked Examples
+
+# Interpreting the pre-normalization plots
+
+1. Box Plot:
+
+* The range of log-normalized counts is not consistent across samples. 
+* There are some genes with high expression (as indicated by the black dots).
+
+2. Density Plot:
+
+* The peak from ~0 to ~2 indicates that most genes tend to lie in this range.
+* However, we notice that this data does not seem to be normally distributed, as it seems to be biased towards the left side, instead of a bell shape curve. The distribution does not seem centered.
+
+This motivates us to normalize our data.
+
+# Interpreting the post-normalization plots
+
+When we filter out our lowly-expressed genes, we see better results:
+
+1. Box Plot:
+
+By our comparing our post-normalized box plots to our pre-normalized box plots we can infer:
+
+* The range of log-normalized counts is now consistent across all samples.
+* The median values per sample (thick black line in each box), aligns with median value across all samples.
+* The y-axis ranges changes from ~0-22 to ~0-15.
+
+2. Density Plot
+
+By our comparing our post-normalized density plots to our pre-normalized density plots we can infer:
+
+* The data is now bell-shaped, and we can infer it is normally distributed now.
+* The peak from ~2 to ~7 indicates that most genes tend to lie in this range.
+
+3. MDS Plot
+
+**Inference**
+
+* The conditions tend to cluster well together, and we can see no obvious outliers.
 
 
+***
 
+# Peforming Normalization
+
+1. Using the TMM method via edgeR
+
+```
+dge- DGEList(counts = x[,2:ncol(x)],group = sample_data$patient)
+dge_filtered <- dge[filterByExpr(dge),]
+dge_filtered  <- calcNormFactors(dge_filtered , method = "TMM")
+norm_cpm <- cpm(dge_filtered , log = FALSE, prior.count = 1)
+
+```
+
+2. Using Sizefactor method via DESEQ2
+
+
+```
+counts <- x[,2:ncol(x)]
+
+keep <- rowSums(counts >= 10) >= 2
+counts_filtered <- counts[keep, ]
+
+dds <- DESeqDataSetFromMatrix(countData = counts_filtered, 
+                              colData = sample_data,
+                              design = design)
+
+dds<- estimateSizeFactors(dds)
+
+norm_counts <- counts(dds, normalized = TRUE)
+
+```
+
+# Exercises
+
+These exercises are the same exercises as identifier mapping. See the solutions here: 
