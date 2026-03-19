@@ -214,4 +214,12 @@ norm_counts <- counts(dds, normalized = TRUE)
 
 # Exercises
 
-These exercises are the same exercises as identifier mapping. See the solutions here: 
+These exercises are the same exercises as identifier mapping. 
+See the solutions [here](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-Identifier-Mapping#61-exercise-1-gse119732).
+
+# Takeaways:
+
+1. Generating pre-normalization plots can help you understand the distribution of data and thresholds for normalization.
+2. Post-normalization plots can help verify if normalization was performed correctly.
+3. Performing normalization is almost always neccessary to get rid of technical variation.
+
