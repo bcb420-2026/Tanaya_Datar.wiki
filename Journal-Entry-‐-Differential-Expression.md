@@ -421,4 +421,67 @@ Heatmap(
 
 Strong clustering by condition: We observe strong clustering by condition by the clear separation between pink annotation cyan annotation samples.
 
+# Differential expression with DESeq2
+
+In contrast to limma and edgeR, DESeq2 performs differential expression analysis for RNA-seq count data.
+
+```
+obj <- readRDS("data/d1_qc_objects.rds")
+dge_f <- obj$dge_f
+meta <- obj$meta
+
+library(DESeq2)
+
+count_mat <- dge_f$counts
+storage.mode(count_mat) <- "integer"
+stopifnot(all(colnames(count_mat) == meta$sample))
+
+dds <- DESeqDataSetFromMatrix(
+  countData = count_mat,
+  colData = as.data.frame(meta),
+  design = ~ cellline + treatment
+)
+
+dds <- DESeq(dds)
+```
+We can visualize these results using a vocalno plot
+
+```
+library(ggplot2)
+library(dplyr)
+library(tibble)
+
+vol <- as.data.frame(res_20_vs_nt) %>%
+  rownames_to_column("gene") %>%
+  mutate(
+    neglog10p = -log10(pvalue),
+    direction = case_when(
+      !is.na(padj) & padj < 0.05 & log2FoldChange > 0 ~ "Up",
+      !is.na(padj) & padj < 0.05 & log2FoldChange < 0 ~ "Down",
+      TRUE ~ "Not sig"
+    )
+  )
+
+ggplot(vol, aes(log2FoldChange, neglog10p)) +
+  geom_point(aes(color = direction), alpha = 0.7, size = 1.2) +
+  scale_color_manual(values = c(Up = "red", Down = "blue", `Not sig` = "grey70")) +
+  theme_minimal() +
+  labs(title = "DESeq2: 20CTG vs NT", x = "log2 FC", y = "-log10(p)", color = NULL)
+```
+
+**Inference**
+
+The Volcano Plot looks very similar to the plots from limma, and edgeR. However, there seems to be less outliers in the Volcano Plot as compared to edgeR. This approach shows more significant p-value hits for the extreme outliers and log-fold change is also more extreme for outliers.
+
+
+# Takeaways:
+
+1. It is good to have experience performing DE in each library. But more importantly, you must know the underlying statistics behind each library to understand when to use which.
+
+2. Visualization of results is very important whether it is a BCV plot, heatmap or volcano plot, specifically the inference/interpretation of these plots can tell you a lot about the dataset and the analysis done on it.
+
+Note:
+1. There were no exercises in this notebook
+2. Part 2 was the same as Part 1, so I just ran the code in RStudio!
+
 
