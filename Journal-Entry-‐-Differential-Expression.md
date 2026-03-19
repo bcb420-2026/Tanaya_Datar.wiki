@@ -264,11 +264,161 @@ ggplot(volcano_df, aes(x = logFC, y = -log10(P.Value), color = sig)) +
 
 We infer that the DEGs separate very well in the plot, with clear TRUE and FALSE labeled genes. The data looks great.
 
-#5
+# Differential expression with edgeR
+
+* In contrast to Limma, edgeR uses the following pipeline called quasi-likelihood pipeline:
+
+* Start from raw counts in a DGEList
+* Estimate dispersions
+* Fit a QL GLM
+* Perform QL F-tests for contrasts of interest
+
+```
+obj <- readRDS("data/d1_qc_objects.rds")
+dge_f <- obj$dge_f
+meta <- obj$meta
+mappings <- obj$mappings
+
+design <- obj$design
+
+# Contrasts
+contr <- makeContrasts(
+  `3CTG_vs_NT` = treatment3CTG - treatmentNT,
+  `20CTG_vs_NT` = treatment20CTG - treatmentNT,
+  `20CTG_vs_3CTG` = treatment20CTG - treatment3CTG,
+  levels = design
+)
+
+# Estimate dispersion and fit QL model
+edge <- edgeR::estimateDisp(dge_f, design)
+fit <- edgeR::glmQLFit(edge, design)
+```
+
+* For edgeR, it is recommended we plot a BCV variance plot.
+
+```
+plotBCV(edge)
+```
+
+**Inference:**
+The x-axis represents the gene expression abundance (average log CPM), while the y-axis represents biological variability. Each black point represents a gene, with the common dispersion (red line) indicating overall variability and the trended dispersion (blue line) showing abundance-dependent variation.
+The BCV plot reflects higher dispersion or more variability at low expression levels, with decreasing dispersion as expression increases, which is expected behaviour, as highly expressed genes tend to have more stable and less variable measurements. Most genes cluster around the trend line in blue. 
+
+We can visualize these results in two ways:
+
+1. Using a volcano plot
+2. Using a heatmap
+
+```
+volcano_df <- tab_20_vs_nt %>%
+  mutate(sig = FDR < 0.05)
+
+ggplot(volcano_df, aes(x = logFC, y = -log10(PValue), color = sig)) +
+  geom_point(alpha = 0.6) +
+  theme_minimal() +
+  labs(
+    title = "EdgeR: 20CTG vs NT",
+    x = "log2 fold-change",
+    y = "-log10(p-value)"
+  )
+```
+Before we plot a heatmap, we need to perform some QC:
+1. First we map ensembl ids to gene ids
+2. We select top hits by selecting genes with FDR< 0.05
+
+```
+top_n <- 50  # change to 25/100 as desired
+
+top_hits_tbl <- tab_20_vs_nt_annot %>%
+  arrange(FDR, PValue) %>%
+  slice_head(n = top_n)
+
+# Ensembl IDs for subsetting the matrix
+top_hits_ensembl <- top_hits_tbl$ensembl
+
+# Row labels we want to show on the heatmap
+top_hits_labels <- top_hits_tbl$display_name
+
+head(top_hits_tbl[, c("ensembl","display_name","logFC","FDR")])
+```
+
+To visualize these results, it is a good practice to visualize logCPM results and annotate the genes with the treatment condition.
+
+```
+# logCPM from counts for visualization
+# logCPM for visualization
+logcpm <- edgeR::cpm(counts, log = TRUE, prior.count = 1)
+
+# Keep only genes present in the expression matrix
+keep <- top_hits_ensembl %in% rownames(logcpm)
+
+hm_mat <- logcpm[top_hits_ensembl[keep], , drop = FALSE]
+
+# Create labels aligned to hm_mat rows
+hm_labels <- top_hits_labels[keep]
+
+# IMPORTANT: avoid duplicate rownames (HGNC symbols can repeat)
+# Make labels unique while preserving readability
+rownames(hm_mat) <- make.unique(hm_labels)
+
+# Z-score per gene across samples for pattern visibility
+hm_z <- t(scale(t(hm_mat)))
+
+dim(hm_z)
 
 
+meta$cellline <- as.factor(meta$cellline)
+meta$treatment <- as.factor(meta$treatment)
 
+# Set3 palettes (qualitative)
+treat_levels <- levels(meta$treatment)
+cell_levels  <- levels(meta$cellline)
 
+treat_cols <- setNames(
+  brewer.pal(max(3, length(treat_levels)), "Set3")[seq_along(treat_levels)],
+  treat_levels
+)
 
+cell_cols <- setNames(
+  brewer.pal(max(3, length(cell_levels)), "Set2")[seq_along(cell_levels)],
+  cell_levels
+)
+
+ha <- HeatmapAnnotation(
+  treatment = meta$treatment,
+  cellline  = meta$cellline,
+  col = list(
+    treatment = treat_cols,
+    cellline  = cell_cols
+  ),
+  annotation_legend_param = list(
+    treatment = list(title = "Treatment"),
+    cellline  = list(title = "Cell line")
+  )
+)
+
+```
+
+We can then plot the heatmap by the following code
+
+```
+col_fun <- circlize::colorRamp2(c(-2, 0, 2), c("blue", "white", "red"))
+
+Heatmap(
+  hm_z,
+  col = col_fun,
+  top_annotation = ha,
+  show_row_names = FALSE,
+  show_column_names = FALSE,
+  cluster_rows = TRUE,
+  cluster_columns = TRUE,
+  row_title = paste0("Top ", nrow(hm_z), " genes (edgeR: 20CTG vs NT)"),
+  column_title = "Samples"
+)
+
+```
+**Inference**
+
+Strong clustering by condition: We observe strong clustering by condition by the clear separation between pink annotation cyan annotation samples.
 
 
