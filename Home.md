@@ -50,6 +50,18 @@
 |8. | [Journal VII - G:Profiler](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-G:Profiler) | _Tuesday, 10th March, 2026_|
 |9. | [Journal VIII - GSEA](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Journal-Entry-%E2%80%90-GSEA) | _Tuesday, 17th March, 2026_|
 
+## Assigned Readings
+
+- No assigned papers in Week 2, 6, 7, 10-13.
+
+| #           | Entry | Date |
+|------------------|-------------|-------------|
+|1.|[Week 1 - Five Pillars of Computational Reproducibility](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-1-%E2%80%90-Five-Pillars-of-Computational-Reproducibility)| _Tuesday, 13th January, 2026_| 
+|2.|[Week 1 - Reproducible, scalable, and shareable analysis](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-1-%E2%80%90-Reproducible,-scalable,-and-shareable-analysis)| _Tuesday, 16th January, 2026_
+|3.|[Week 3- From bench to bytes: a practical guide to RNA-seq analysis ](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-3-%E2%80%90-Guide-to-RNA-sequencing-data-analysis)| _Tuesday, 27th January, 2026_|
+|4.|[Week 3- RNA-seq through the years ](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-3%E2%80%90-RNA-sequencing:-the-teenage-years)| _Tuesday, 30th January, 2026_|
+
+
 
 ## Miscellaneous
 
