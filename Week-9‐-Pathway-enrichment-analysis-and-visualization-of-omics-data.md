@@ -12,7 +12,7 @@ To provide a practical guide for performing pathway enrichment analysis on omics
 
 # Key Notes:
 
-* Pathway enrichment analysis is used to interpret large gene lists from omics data (e.g., RNA-seq).It identifies biological pathways that are statistically over-represented.
+* Pathway enrichment analysis is used to interpret large gene lists from omics data (RNA-seq).It identifies biological pathways that are statistically over-represented.
 * Pathway enrichment analysis: A statistical method to determine whether specific pathways appear more often in a gene list than expected by chance.
 * Thresholded Analysis Input: Gene List: A filtered set
 * Non-thresholded Analysis Input: Ranked gene list: Genes ordered by score
