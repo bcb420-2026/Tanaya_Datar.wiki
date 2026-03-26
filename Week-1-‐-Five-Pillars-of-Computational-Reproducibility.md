@@ -13,7 +13,7 @@ This paper addresses the challenge of reproducibility in computational research,
 
 # Key Notes:
 
-* Problem: Bioinformatics studies show very low reproducibility rates (e.g., 5–26% depending on the tool). Irreproducible research can mislead the scientific community, waste resources, and in clinical contexts, endanger patient safety (e.g., Anil Potti chemotherapy case).
+* Problem: Bioinformatics studies show very low reproducibility rates (5–26% depending on the tool). Irreproducible research can mislead the scientific community, waste resources, and in clinical contexts, endanger patient safety (Anil Potti chemotherapy case).
 
 * Automated Workflows:
 1. Manual methods (spreadsheets, multiple platforms) increase errors.
