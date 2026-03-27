@@ -65,8 +65,9 @@
 |7.|[Week 4- Selecting between‐sample RNA‐Seq normalization methods from the perspective of their assumptions](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-4-%E2%80%90-Selecting-between%E2%80%90sample-RNA%E2%80%90Seq-normalization-methods-from-the-perspective-of-their-assumptions)|_Tuesday, 27th January, 2026_|
 |8.|[Week 4 - TMM Normalization](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-4-%E2%80%90-TMM-Normalization)|_Tuesday, 27th January, 2026_|
 |9.|[Week 5- Impact of Outdated Gene Annotations](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-5-%E2%80%90-Impact-of-outdated-gene-annotations-on-pathway-enrichment-analysis)| _Tuesday, 3rd February, 2026_|
-|10.|[Week 8- GSEA](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-8-%E2%80%90-Gene-set-enrichment-analysis:-A-knowledge%E2%80%90based-approach-for-interpreting-genome%E2%80%90wide-expression-profiles)| _Tuesday, 24th February, 2026_|
-|11.|[Week 9 - Pathway and Enrichment Analysis and Visualization](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-9%E2%80%90-Pathway-enrichment-analysis-and-visualization-of-omics-data)|_Tuesday, 3rd March, 2026_|
+|10.|[Week 5- Toward a gold standard for benchmarking gene set enrichment analysis](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-5%E2%80%90Toward-a-gold-standard-for-benchmarking-gene-set-enrichment-analysis)| _Tuesday, 3rd February, 2026_|
+|11.|[Week 8- GSEA](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-8-%E2%80%90-Gene-set-enrichment-analysis:-A-knowledge%E2%80%90based-approach-for-interpreting-genome%E2%80%90wide-expression-profiles)| _Tuesday, 24th February, 2026_|
+|12.|[Week 9 - Pathway and Enrichment Analysis and Visualization](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-9%E2%80%90-Pathway-enrichment-analysis-and-visualization-of-omics-data)|_Tuesday, 3rd March, 2026_|
 
 
 ## Miscellaneous
