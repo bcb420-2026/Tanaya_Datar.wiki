@@ -56,13 +56,17 @@
 
 | #           | Entry | Date |
 |------------------|-------------|-------------|
-|1.|[Week 1 - Five Pillars of Computational Reproducibility](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-1-%E2%80%90-Five-Pillars-of-Computational-Reproducibility)| _Tuesday, 13th January, 2026_| 
-|2.|[Week 1 - Reproducible, scalable, and shareable analysis](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-1-%E2%80%90-Reproducible,-scalable,-and-shareable-analysis)| _Tuesday, 16th January, 2026_
-|3.|[Week 3- From bench to bytes: a practical guide to RNA-seq analysis ](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-3-%E2%80%90-Guide-to-RNA-sequencing-data-analysis)| _Tuesday, 27th January, 2026_|
-|4.|[Week 3- RNA-seq through the years ](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-3%E2%80%90-RNA-sequencing:-the-teenage-years)| _Tuesday, 30th January, 2026_|
-|10.|[Week 5- Impact of Outdated Gene Annotations](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-5-%E2%80%90-Impact-of-outdated-gene-annotations-on-pathway-enrichment-analysis)| _Tuesday, 3rd February, 2026_|
-|11.|[Week 8- GSEA](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-8-%E2%80%90-Gene-set-enrichment-analysis:-A-knowledge%E2%80%90based-approach-for-interpreting-genome%E2%80%90wide-expression-profiles)| _Tuesday, 24th February, 2026_|
-|12.|[Week 9 - Pathway and Enrichment Analysis and Visualization](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-9%E2%80%90-Pathway-enrichment-analysis-and-visualization-of-omics-data)|_Tuesday, 3rd March, 2026_|
+|1.|[Week 1 - Five Pillars of Computational Reproducibility](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-1-%E2%80%90-Five-Pillars-of-Computational-Reproducibility)| _Tuesday, 6th January, 2026_| 
+|2.|[Week 1 - Reproducible, scalable, and shareable analysis](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-1-%E2%80%90-Reproducible,-scalable,-and-shareable-analysis)| _Tuesday, 6th January, 2026_
+|3.|[Week 3- From bench to bytes: a practical guide to RNA-seq analysis ](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-3-%E2%80%90-Guide-to-RNA-sequencing-data-analysis)| _Tuesday, 20th January, 2026_|
+|4.|[Week 3- RNA-seq through the years ](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-3%E2%80%90-RNA-sequencing:-the-teenage-years)| _Tuesday, 20th January, 2026_|
+|5.|[Week 4 - edgeR](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-4--%E2%80%90-edgeR)|_Tuesday, 27th January, 2026_|
+|6.|[Week 4 - Count‐based differential expression analysis of RNA sequencing data](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-4-%E2%80%90-Count%E2%80%90based-differential-expression-analysis-of-RNA-sequencing-data)|_Tuesday, 27th January, 2026_|
+|7.|[Week 4- Selecting between‐sample RNA‐Seq normalization methods from the perspective of their assumptions](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-4-%E2%80%90-Selecting-between%E2%80%90sample-RNA%E2%80%90Seq-normalization-methods-from-the-perspective-of-their-assumptions)|_Tuesday, 27th January, 2026_|
+|8.|[Week 4 - TMM Normalization](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-4-%E2%80%90-TMM-Normalization)|_Tuesday, 27th January, 2026_|
+|9.|[Week 5- Impact of Outdated Gene Annotations](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-5-%E2%80%90-Impact-of-outdated-gene-annotations-on-pathway-enrichment-analysis)| _Tuesday, 3rd February, 2026_|
+|10.|[Week 8- GSEA](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-8-%E2%80%90-Gene-set-enrichment-analysis:-A-knowledge%E2%80%90based-approach-for-interpreting-genome%E2%80%90wide-expression-profiles)| _Tuesday, 24th February, 2026_|
+|11.|[Week 9 - Pathway and Enrichment Analysis and Visualization](https://github.com/bcb420-2026/Tanaya_Datar/wiki/Week-9%E2%80%90-Pathway-enrichment-analysis-and-visualization-of-omics-data)|_Tuesday, 3rd March, 2026_|
 
 
 ## Miscellaneous
